@@ -227,9 +227,9 @@
         "version": "1.4.0",
         "date": "2026-12-30",
         "size": "56 MB",
-        "url": "",
+        "url": "https://github.com/jijialbor/SubFields3D/releases/download/v1.4.0/Subfields_3D_Setup_1.4.0.exe",
         "notes": "Licences: BASIC for the 3D stage builder, PRO for the Resolume link, PRO+ for future features, and a free 30-day trial with everything.\nActivation with your email and a code for your PC, checked offline. Renewals and upgrades arrive by themselves when the PC is online.\nPreview Monitor shows Arena's own preview over Spout, with every slice outlined and labelled.\nPreview Monitor measures how much of each slice the clip fills, and where it leaves black or empty areas.\nHelp > Licence & Activation shows your plan, PC ID and email.",
-        "file": "assets/downloads/Subfields_3D_Setup_1.4.0.exe"
+        "file": ""
       }
     ]
   },

@@ -122,10 +122,10 @@
           F('download.requirements', 'System requirements', 'textarea', { hint: 'One per line. The section is hidden while empty.' }),
           F('download.install_steps', 'Installation instructions', 'textarea', { hint: 'One step per line.' }),
         ] },
-        { title: 'Releases (newest first)', note: 'The first release in the list is shown as the latest. Leave the download link empty to show the REQUEST A LICENCE button instead (recommended for licensed software). To offer a public download, upload the installer to GitHub Releases and paste its link.', fields: [
+        { title: 'Releases (newest first)', note: 'The first release in the list is shown as the latest. Leave the download link empty to show the REQUEST A LICENCE button instead (recommended for licensed software). To offer a public download, upload the installer to GitHub Releases (github.com/jijialbor/SubFields3D/releases/new) and paste the installer's link here.', fields: [
           F('download.releases', 'Versions', 'list', { titleKey: 'version', titlePrefix: 'v',
             item: [F('version', 'Version (e.g. 1.0.0)'), F('date', 'Release date', 'date'), F('size', 'File size (e.g. 85 MB)'),
-              F('url', 'Download link (installer URL, optional)', 'url'), F('file', 'Installer file on this site (optional)', 'text', { hint: 'e.g. assets/downloads/Subfields_3D_Setup_1.4.0.exe. Used when the download link is empty.' }), F('notes', "What's new", 'textarea', { hint: 'One change per line.' })],
+              F('url', 'Download link (installer URL, optional)', 'url'), F('file', 'Installer file on this site (optional)', 'text', { hint: 'Only for small files kept in assets/. Used when the download link is empty; for installers use GitHub Releases.' }), F('notes', "What's new", 'textarea', { hint: 'One change per line.' })],
             add: 'Add release', addTop: true, blank: { version: '', date: '', size: '', url: '', file: '', notes: '' } }),
         ] },
       ],
