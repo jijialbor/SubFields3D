@@ -1,0 +1,331 @@
+{
+  "site": {
+    "name": "Subfields 3D",
+    "developer": "JPHON",
+    "tagline": "3D Stage & LED Wall Visualiser for Resolume",
+    "motto": "DESIGN THE STAGE. SEE THE SHOW.",
+    "meta_description": "Subfields 3D by JPHON: design your stage and LED walls in 3D and see your real Resolume Arena output on them. Advanced Output slices, a live Preview Monitor, PTZ camera views and presentation mode.",
+    "jphon_url": "https://jijialbor.github.io/jphon/",
+    "contact_email": "jphongpv@gmail.com",
+    "phone": "+63 994 667 4407",
+    "facebook_url": ""
+  },
+  "images": {
+    "logo": "assets/img/logo.png",
+    "hero": "assets/uploads/subfields-3d-window.jpg"
+  },
+  "home": {
+    "eyebrow": "3D stage visualiser for Resolume",
+    "hero_title": "SEE THE SHOW BEFORE IT IS BUILT.",
+    "hero_subtitle": "Build your stage and LED walls in 3D, then watch your real Resolume output play on them.",
+    "hero_description": "Subfields 3D shows your LED walls, truss, roofs and crowd as they will really stand at the venue, and puts Resolume Arena's live picture on every wall, cut exactly by your Advanced Output slices.",
+    "cta_download": "DOWNLOAD",
+    "cta_pricing": "SEE PRICING",
+    "hero_note": "For Windows 10 and Windows 11 (64-bit). Free 30-day trial.",
+    "about_title": "THE PHYSICAL SIDE OF YOUR SHOW, IN 3D.",
+    "about_text": "Resolume stays in charge of the picture: clips, layers, effects and mapping. Subfields 3D takes care of the physical side: how big the walls are, where they stand, what the audience and the cameras will see.\n\nDesign the stage, check the sight-lines and the slice mapping, and show the client the finished look on your laptop, before a single panel is loaded in.",
+    "highlights": [
+      {
+        "title": "THE REAL SIZES",
+        "text": "Add LED walls by panel count: width, height, area and pixel resolution are calculated for you."
+      },
+      {
+        "title": "YOUR REAL CONTENT",
+        "text": "Resolume Arena's live output on the walls, over Spout or NDI, cut by your own Advanced Output slices."
+      },
+      {
+        "title": "READ-ONLY AND SAFE",
+        "text": "Subfields 3D only reads from Resolume. It never changes your composition or your live output."
+      }
+    ],
+    "audiences_title": "MADE FOR THE PEOPLE WHO BUILD THE SHOW.",
+    "features_title": "EVERYTHING TO PLAN AN LED STAGE.",
+    "features_cta": "Watch the tutorials",
+    "mission_title": "WHY WE BUILT SUBFIELDS 3D"
+  },
+  "audiences": [
+    {
+      "icon": "truss",
+      "title": "Production & rental companies",
+      "text": "Plan LED stages for concerts, conferences and events, and present them to clients with confidence.",
+      "points": "Stage, risers, stairs, truss, roofs, tents, speakers and barriers\nLED walls, curved walls, LED floors and custom shapes, by panel count\nPanel counts, sizes and pixel resolutions for every wall\nPresentation mode to show the client the finished design, full screen"
+    },
+    {
+      "icon": "resolume",
+      "title": "VJs & Resolume operators",
+      "text": "Check your content and your slice mapping on a 3D model of the stage, without the LED walls in front of you (PRO licence).",
+      "points": "Resolume Arena's live output on every wall, over Spout or NDI\nWalls follow your Advanced Output slices, and update when you save in Arena\nPreview Monitor: Arena's own preview with every slice outlined and labelled\nSee how much of each slice your clip fills, before it goes live"
+    },
+    {
+      "icon": "camera",
+      "title": "Churches & venues with LED walls",
+      "text": "Plan a new LED installation or a special service, and check what the audience and the cameras will see.",
+      "points": "Look from the audience, the front, the top or any camera\nPTZ camera markers with a view cone and line of sight\nA crowd for scale and audience sight-lines\nSave every design as its own project file"
+    }
+  ],
+  "features": [
+    {
+      "published": true,
+      "icon": "stage",
+      "title": "3D stage builder",
+      "text": "Build the stage with decks, platforms, risers, stairs and ramps, then add truss, scaffold, roofs, tents, speakers and barriers. Move and rotate everything, with snapping and undo.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "ledwall",
+      "title": "LED walls by panel count",
+      "text": "Add flat LED walls, curved walls, LED floors and custom-shaped walls by panel count (e.g. 12 x 8). Width, height, area and pixel resolution are calculated for you, and panels can be numbered and highlighted.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "users",
+      "title": "Crowd and sight-lines",
+      "text": "Add an audience for scale and look from the crowd, the front, the side, the top or a free camera to judge the design before load-in.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "ptz",
+      "title": "Camera planning",
+      "text": "Place PTZ camera markers, see their field of view and line of sight, and look through any camera to check the shot.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "present",
+      "title": "Presentation mode",
+      "text": "Show the finished design to a client, full screen, and switch between saved views with the number keys.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "video",
+      "title": "Video files and test pattern",
+      "text": "Play a video file or the built-in test pattern on the LED walls, to show content on the stage without Resolume.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "resolume",
+      "title": "Resolume live output on the walls (PRO)",
+      "text": "Receive Resolume Arena's live output over Spout (same PC) or NDI (network) and see it on every virtual LED wall, in real time.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "slices",
+      "title": "Advanced Output slices (PRO)",
+      "text": "Link each wall to its slice in Arena's Advanced Output. Walls show exactly their part of the picture, and follow renames and layout changes when you save in Arena.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "tv",
+      "title": "Preview Monitor (PRO)",
+      "text": "Arena's own preview, before it goes live, with every slice outlined and labelled. See how much of each slice the clip fills, and where it leaves gaps.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "broadcast",
+      "title": "Live Output Monitor (PRO)",
+      "text": "The picture the LED walls receive right now, with the slice outlines on top. Click a slice to select its wall.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "file",
+      "title": "One file per design",
+      "text": "Save each stage as a .jphonscene project file and open it again with a double-click, on any PC with Subfields 3D.",
+      "image": ""
+    }
+  ],
+  "mission": {
+    "mission": "To give production teams, VJs and venues a clear, affordable way to design LED stages in 3D and check their real content on them, before the truck is loaded.",
+    "vision": "Every LED stage planned, checked and approved on screen first, so show day has no surprises.",
+    "values": [
+      {
+        "title": "Accuracy",
+        "text": "Real panel sizes, real slices, real content. Nothing faked."
+      },
+      {
+        "title": "Safety",
+        "text": "Read-only with Resolume. It never touches your live show."
+      },
+      {
+        "title": "Simplicity",
+        "text": "Clear controls and plain wording, built for show crews."
+      },
+      {
+        "title": "Partnership",
+        "text": "Improved together with the people who use it on real shows."
+      }
+    ]
+  },
+  "support": {
+    "title": "READY TO BUILD YOUR STAGE?",
+    "text": "Subfields 3D is licensed software. Start with a free 30-day trial with every feature, then choose BASIC for the 3D stage builder or PRO to add the Resolume link.",
+    "cta": "VIEW LICENCE OPTIONS",
+    "note": "Not sure which licence you need? Contact us and tell us about your show."
+  },
+  "tutorials": {
+    "title": "LEARN SUBFIELDS 3D.",
+    "intro": "Video guides from your first stage to a complete Resolume setup with slices and the Preview Monitor.",
+    "categories": [
+      {
+        "name": "Getting Started"
+      },
+      {
+        "name": "Installation and Activation"
+      },
+      {
+        "name": "Building a Stage"
+      },
+      {
+        "name": "LED Walls and Panels"
+      },
+      {
+        "name": "Truss, Roofs and Crowd"
+      },
+      {
+        "name": "Cameras and Views"
+      },
+      {
+        "name": "Connecting Resolume (Spout and NDI)"
+      },
+      {
+        "name": "Advanced Output Slices"
+      },
+      {
+        "name": "Preview Monitor"
+      },
+      {
+        "name": "Presentation Mode"
+      },
+      {
+        "name": "Troubleshooting"
+      }
+    ],
+    "items": []
+  },
+  "download": {
+    "title": "GET SUBFIELDS 3D.",
+    "description": "Download the latest version of Subfields 3D for Windows. A licence is required to use it.",
+    "notice": "Subfields 3D is licensed software. Contact us for a free 30-day trial code and the installer.",
+    "platform_note": "For Windows 10 (version 1809 or newer) or Windows 11, 64-bit.",
+    "macos_note": "",
+    "macos_steps": "",
+    "request_cta": "REQUEST A 30-DAY TRIAL",
+    "request_note": "Send us your email address. We will send you the installer, and once it is installed, an activation code for your PC.",
+    "download_note": "DOWNLOAD EXE gets the installer now. Install it, open Subfields 3D and send us your email address and the PC ID it shows: we reply with your activation code (free 30-day trial).",
+    "requirements": "Windows 10 (version 1809 or newer) or Windows 11, 64-bit\nA graphics card with OpenGL 3.3 (practically every card made since 2010; a dedicated GPU is recommended for large stages and crowds)\nFor the Resolume link (PRO): Resolume Arena with Advanced Output\nSpout: Resolume and Subfields 3D on the same PC. NDI: the same PC or the same network",
+    "install_steps": "Run the installer you received.\nFollow the steps in the installer. Device registration is optional: the app works the same either way.\nOpen Subfields 3D. The Activate window shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE. No internet is needed.",
+    "releases": [
+      {
+        "version": "1.4.0",
+        "date": "2026-12-30",
+        "size": "56 MB",
+        "url": "",
+        "notes": "Licences: BASIC for the 3D stage builder, PRO for the Resolume link, PRO+ for future features, and a free 30-day trial with everything.\nActivation with your email and a code for your PC, checked offline. Renewals and upgrades arrive by themselves when the PC is online.\nPreview Monitor shows Arena's own preview over Spout, with every slice outlined and labelled.\nPreview Monitor measures how much of each slice the clip fills, and where it leaves black or empty areas.\nHelp > Licence & Activation shows your plan, PC ID and email."
+      }
+    ]
+  },
+  "about": {
+    "title": "THE STORY BEHIND SUBFIELDS 3D.",
+    "intro": "Subfields 3D was built for show crews who want to see an LED stage, with its real content, before it is built.",
+    "story": "Planning an LED stage usually means drawings, spreadsheets of panel counts and a lot of imagination. Whether the content fits the walls, and what the audience and the cameras will really see, is often only known on show day.\n\nSubfields 3D puts the stage, the walls and Resolume's real output together on one screen, so the design can be checked and shown to the client long before load-in.",
+    "why": "LED walls are expensive to rent and slow to rig. A wrong size, a slice in the wrong place or content that does not fit costs time on site, when there is the least of it. Full previsualisation suites are powerful, but expensive and complex for everyday events.",
+    "problems": "Panel counts, sizes and resolutions worked out by hand.\nSlice mapping that can only be checked on the real walls.\nClients who need to see the stage before they approve it.\nCamera positions and sight-lines that are guessed, not planned.",
+    "philosophy": "Accurate and honest. Sizes are real, slices come from Arena's own files, and the app only reads from Resolume: it never changes your composition or your live output.",
+    "future": "More stage elements, more ways to bring in content and venues, and the PRO+ features to come, shaped by feedback from the crews who use Subfields 3D.",
+    "developer_text": "Subfields 3D is part of the JPHON software family, together with MultiAngle Studio and FLOW Presenter. It is developed independently and keeps improving through feedback from the people who use it.\n\nIf you find a bug, have a suggestion or need a feature for your shows, please get in touch."
+  },
+  "pricing": {
+    "title": "BASIC, PRO OR PRO+. YOUR CHOICE.",
+    "subtitle": "Start with a free 30-day trial, then choose BASIC for the 3D stage builder, PRO to add the Resolume link, or PRO+ for the future features.",
+    "note": "",
+    "no_price_text": "Contact us for pricing",
+    "plans": [
+      {
+        "published": true,
+        "featured": false,
+        "for": "3D stage design",
+        "name": "BASIC",
+        "price": "",
+        "period": "",
+        "text": "Everything you need to design an LED stage in 3D and show it to your client.",
+        "includes": "3D stage builder: stage, risers, stairs, truss, roofs, tents, speakers\nLED walls, curved walls, LED floors and custom shapes, by panel count\nCrowd, camera markers and camera views\nPresentation mode\nVideo files and the test pattern on the walls\nNo Resolume link",
+        "cta": "GET BASIC"
+      },
+      {
+        "published": true,
+        "featured": true,
+        "for": "Stage design + Resolume",
+        "name": "PRO",
+        "price": "",
+        "period": "",
+        "text": "Everything in BASIC, plus the Resolume link: your real Arena output on the walls, cut by your own slices.",
+        "includes": "Everything in BASIC\nResolume Arena's live output on the walls (Spout and NDI)\nAdvanced Output slices on every wall, always up to date\nPreview Monitor with slice outlines and fill check\nLive Output Monitor\nCapture device and screen capture inputs",
+        "cta": "GET PRO"
+      },
+      {
+        "published": true,
+        "featured": false,
+        "badge": "Future updates",
+        "for": "Everything to come",
+        "name": "PRO+",
+        "price": "",
+        "period": "",
+        "text": "Everything in PRO today, plus the new features we add to Subfields 3D in future updates.",
+        "includes": "Everything in PRO\nNew PRO+ features as they are released\nThe same code: new features unlock by themselves",
+        "cta": "ASK ABOUT PRO+"
+      },
+      {
+        "published": true,
+        "featured": false,
+        "for": "Custom setups",
+        "name": "Setup & Training",
+        "price": "",
+        "period": "",
+        "text": "Help connecting Subfields 3D to your Resolume setup and training your crew.",
+        "includes": "Setting up Spout or NDI and your Advanced Output slices\nBuilding your first stage together\nRemote training for your designers and operators",
+        "cta": "ASK US"
+      }
+    ],
+    "every_licence": "A free 30-day trial with every feature, including the Resolume link\nOne activation code for your PC, checked offline: no internet needed to work\nThe same code for renewals and upgrades: changes arrive by themselves when the PC is online\nUpgrade from BASIC to PRO or PRO+ at any time\nHelp getting started with your stage and your Resolume setup",
+    "faq": [
+      {
+        "q": "Can I try it before I buy?",
+        "a": "Yes. Every new customer starts with a free 30-day trial with every feature, including the Resolume link. Contact us and we will send you a trial activation code by email."
+      },
+      {
+        "q": "What is the difference between BASIC, PRO and PRO+?",
+        "a": "BASIC is the 3D stage builder: stages, LED walls, truss, crowd, cameras and presentation mode, with video files and the test pattern on the walls.\n\nPRO adds the Resolume link: Resolume Arena's live output on the walls over Spout or NDI, your Advanced Output slices on every wall, the Preview Monitor and the Live Output Monitor.\n\nPRO+ has everything in PRO today, plus the new features that come in future updates.\n\nYou can upgrade at any time and keep the same code."
+      },
+      {
+        "q": "How does activation work?",
+        "a": "Install Subfields 3D and open it. The Activate window shows your PC ID. Send us your email address and that PC ID, and we will email you an activation code like XXXXX-XXXXX-XXXXX-XXXXX-XXXXX. Enter your email and the code in the app. No internet connection is needed to activate.\n\nEach code works for one computer. You keep the same code: renewals and upgrades reach your PC by themselves the next time it is online."
+      },
+      {
+        "q": "Does it change anything in Resolume?",
+        "a": "No. Subfields 3D only reads from Resolume: its status, your Advanced Output slices and the picture it sends. It never changes your composition, your clips or your live output."
+      },
+      {
+        "q": "Which version of Resolume do I need?",
+        "a": "The Resolume link is made for Resolume Arena, because the slices come from Arena's Advanced Output. The picture comes over Spout (Resolume on the same PC) or NDI (the same PC or the network)."
+      },
+      {
+        "q": "Can I use it without Resolume?",
+        "a": "Yes. With BASIC you design the stage and play a video file or the built-in test pattern on the LED walls. Resolume is only needed for the PRO features."
+      },
+      {
+        "q": "What hardware do I need?",
+        "a": "A Windows 10 or 11 PC (64-bit) with a graphics card that supports OpenGL 3.3, which is practically every card made since 2010. A dedicated graphics card is recommended for large stages and crowds. See the system requirements on the Download page."
+      }
+    ],
+    "contact_title": "LET'S TALK ABOUT YOUR SHOW.",
+    "contact_text": "Tell us what kind of stages you build, how many LED walls you use and whether you work with Resolume Arena. We will recommend the right licence and help you get started."
+  }
+}
