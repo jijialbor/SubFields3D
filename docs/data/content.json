@@ -213,7 +213,7 @@
   "download": {
     "title": "GET SUBFIELDS 3D.",
     "description": "Download the latest version of Subfields 3D for Windows. A licence is required to use it.",
-    "notice": "Subfields 3D is licensed software. Contact us for a free 30-day trial code and the installer.",
+    "notice": "Subfields 3D is licensed software. Download the installer below, then email us your PC ID for a free 30-day trial code.",
     "platform_note": "For Windows 10 (version 1809 or newer) or Windows 11, 64-bit.",
     "macos_note": "",
     "macos_steps": "",
@@ -221,14 +221,15 @@
     "request_note": "Send us your email address. We will send you the installer, and once it is installed, an activation code for your PC.",
     "download_note": "DOWNLOAD EXE gets the installer now. Install it, open Subfields 3D and send us your email address and the PC ID it shows: we reply with your activation code (free 30-day trial).",
     "requirements": "Windows 10 (version 1809 or newer) or Windows 11, 64-bit\nA graphics card with OpenGL 3.3 (practically every card made since 2010; a dedicated GPU is recommended for large stages and crowds)\nFor the Resolume link (PRO): Resolume Arena with Advanced Output\nSpout: Resolume and Subfields 3D on the same PC. NDI: the same PC or the same network",
-    "install_steps": "Run the installer you received.\nFollow the steps in the installer. Device registration is optional: the app works the same either way.\nOpen Subfields 3D. The Activate window shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE. No internet is needed.",
+    "install_steps": "Run the installer you downloaded (Subfields_3D_Setup_1.4.0.exe).\nFollow the steps in the installer. Device registration is optional: the app works the same either way.\nOpen Subfields 3D. The Activate window shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE. No internet is needed.",
     "releases": [
       {
         "version": "1.4.0",
         "date": "2026-12-30",
         "size": "56 MB",
         "url": "",
-        "notes": "Licences: BASIC for the 3D stage builder, PRO for the Resolume link, PRO+ for future features, and a free 30-day trial with everything.\nActivation with your email and a code for your PC, checked offline. Renewals and upgrades arrive by themselves when the PC is online.\nPreview Monitor shows Arena's own preview over Spout, with every slice outlined and labelled.\nPreview Monitor measures how much of each slice the clip fills, and where it leaves black or empty areas.\nHelp > Licence & Activation shows your plan, PC ID and email."
+        "notes": "Licences: BASIC for the 3D stage builder, PRO for the Resolume link, PRO+ for future features, and a free 30-day trial with everything.\nActivation with your email and a code for your PC, checked offline. Renewals and upgrades arrive by themselves when the PC is online.\nPreview Monitor shows Arena's own preview over Spout, with every slice outlined and labelled.\nPreview Monitor measures how much of each slice the clip fills, and where it leaves black or empty areas.\nHelp > Licence & Activation shows your plan, PC ID and email.",
+        "file": "assets/downloads/Subfields_3D_Setup_1.4.0.exe"
       }
     ]
   },
