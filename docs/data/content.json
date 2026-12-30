@@ -224,6 +224,14 @@
     "install_steps": "Run the installer you downloaded (Subfields_3D_Setup_1.4.0.exe).\nFollow the steps in the installer. Device registration is optional: the app works the same either way.\nOpen Subfields 3D. The Activate window shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE. No internet is needed.",
     "releases": [
       {
+        "version": "1.4.1",
+        "date": "2026-12-30",
+        "size": "56 MB",
+        "url": "https://github.com/jijialbor/SubFields3D/releases/download/v1.4.1/Subfields_3D_Setup_1.4.1.exe",
+        "notes": "Updates are now required: when a new version is available, Subfields 3D asks you to install it. Without internet it works normally.\nHelp > Check for Update looks for a new version now.\nThe Device ID is shown the same way as in JPHON Software Manager.",
+        "file": ""
+      },
+      {
         "version": "1.4.0",
         "date": "2026-12-30",
         "size": "56 MB",
